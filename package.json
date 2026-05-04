@@ -7,7 +7,7 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "backend": "cd lexiconnect-backend && npm run start",
     "frontend": "cd lexiconnect && npm run dev",
-    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+    "dev": "node init && concurrently \"npm run backend\" \"npm run frontend\""
   },
   "keywords": [],
   "author": "",

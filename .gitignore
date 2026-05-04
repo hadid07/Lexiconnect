@@ -1,3 +1,5 @@
 node_modules/
 lexiconnect/node_modules/
 lexiconnect-backend/node_modules/
+lexiconnect-backend/.env
+config.bat
